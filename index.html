@@ -1,0 +1,997 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Paramdeep Singh — B.Sc. Biotechnology student specializing in molecular biology, bioinformatics, computational biology, and scientific research.">
+  <meta name="theme-color" content="#07110f">
+  <meta property="og:title" content="Paramdeep Singh | Biotechnology · Bioinformatics · Research">
+  <meta property="og:description" content="Modern personal portfolio of Paramdeep Singh showcasing research, bioinformatics projects, leadership, and verified certifications.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/profile-paramdeep.jpg">
+  <title>Paramdeep Singh | Biotechnology · Bioinformatics · Research</title>
+  <link rel="icon" type="image/png" href="assets/favicon-ps.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#home" aria-label="Paramdeep Singh Home">
+        <span class="brand-mark">PS</span>
+        <span class="brand-text">Paramdeep <strong>Singh</strong></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#internships">Internships</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch color theme" title="Toggle Dark / Light mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a class="btn-cv-mini" href="assets/paramdeep-singh-cv.pdf" download="Paramdeep-Singh-CV.pdf" title="Download CV (PDF)">
+          <span>CV</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="pulse-dot"></span>
+            <span>Open to Life-Science Internships &amp; Research</span>
+          </div>
+
+          <p class="hero-kicker">Biotechnology · Bioinformatics · Computational Biology</p>
+          <h1 class="hero-title">
+            Paramdeep Singh
+            <span class="hero-tagline">Building at the intersection of <em>biology</em> &amp; computation.</span>
+          </h1>
+          <p class="hero-lead">
+            B.Sc. Biotechnology undergraduate bridging wet-lab molecular biology (PCR, botanical extraction, fermentation) with dry-lab computational genomics, Biopython, and BLAST-driven sequence analysis.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Work</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            <a href="assets/paramdeep-singh-cv.pdf" download="Paramdeep-Singh-CV.pdf" class="btn btn-ghost">
+              Download CV
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Academic highlights">
+            <div class="metric">
+              <strong>9.47</strong>
+              <span>B.Sc. SGPA</span>
+            </div>
+            <div class="metric">
+              <strong>97.4%</strong>
+              <span>PSEB Merit · Rank 157</span>
+            </div>
+            <div class="metric">
+              <strong>5</strong>
+              <span>Internships &amp; Training</span>
+            </div>
+            <div class="metric">
+              <strong>27+</strong>
+              <span>Certificates</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <div class="portrait-ring ring-outer" aria-hidden="true"></div>
+            <div class="portrait-ring ring-inner" aria-hidden="true"></div>
+            <div class="portrait-card">
+              <img src="assets/profile-paramdeep.jpg" alt="Paramdeep Singh in formal attire" width="420" height="500">
+            </div>
+            <div class="float-chip chip-top" aria-hidden="true">
+              <span class="chip-dot"></span>
+              <span>DNA · BLAST · Python</span>
+            </div>
+            <div class="float-chip chip-bottom">
+              <div class="chip-icon">01</div>
+              <div>
+                <strong>Wet Lab + Dry Lab</strong>
+                <small>CGC University, Mohali</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span>Scroll</span>
+        <i class="scroll-line"></i>
+      </a>
+    </section>
+
+    <!-- About, Education & Research Interests -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">01 / About &amp; Education</span>
+          <h2>Curious about biology.<br><em>Rigorous</em> about building.</h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-card glass-card reveal">
+            <p class="about-lead">
+              I’m a biotechnology undergraduate driven by a balanced focus on <strong>wet-lab experimentation and computational analysis</strong>.
+            </p>
+            <p class="about-text">
+              My work spans PCR principles, botanical extraction, and fermentation technology alongside Python-based bioinformatics, comparative genomics using BLAST, and automated DNA analysis tools. I thrive in environments where biological questions are tackled through methodical lab work, reproducible code, and clear scientific communication.
+            </p>
+            <p class="about-text">
+              Currently serving as <strong>Joint Secretary of the VitaCore Club</strong> at CGC University, Mohali, I actively coordinate scientific events, competitions, and research outreach while building toward a career in molecular biology, genomics, bioinformatics, and biotechnology R&amp;D.
+            </p>
+            <div class="about-tags">
+              <span>Mohali, Punjab, India</span>
+              <span>B.Sc. Biotechnology (2025–2028)</span>
+              <span>Open to Collaboration</span>
+            </div>
+          </div>
+
+          <div class="education-stack reveal">
+            <h3 class="sub-label">Academic Timeline</h3>
+            <article class="edu-card glass-card">
+              <div class="edu-top">
+                <span class="mono-badge">2025 – 2028</span>
+                <span class="score-pill">SGPA 9.47 (Sem 1)</span>
+              </div>
+              <h4>B.Sc. Biotechnology</h4>
+              <p class="edu-org">Chandigarh Group of Colleges (CGC University), Jhanjeri, Mohali</p>
+              <small>Affiliated to I.K. Gujral Punjab Technical University, Jalandhar</small>
+            </article>
+
+            <article class="edu-card glass-card">
+              <div class="edu-top">
+                <span class="mono-badge">March 2025</span>
+                <span class="score-pill">97.4% · Rank 157</span>
+              </div>
+              <h4>Senior Secondary (Class 12), Science</h4>
+              <p class="edu-org">Punjab School Education Board (PSEB)</p>
+              <small>Physics, Chemistry, Biology · Top 0.1% PSEB Merit List</small>
+            </article>
+          </div>
+        </div>
+
+        <div class="interests-wrapper reveal">
+          <h3 class="sub-label">Research Interests</h3>
+          <div class="interests-grid">
+            <article class="interest-item glass-card">
+              <span class="interest-num">01</span>
+              <h4>Molecular Biology</h4>
+              <p>PCR principles, DNA amplification, extraction workflows, and diagnostic foundations.</p>
+            </article>
+            <article class="interest-item glass-card">
+              <span class="interest-num">02</span>
+              <h4>Microbiology &amp; Biotech</h4>
+              <p>Microbial systems, fermentation technology, botanical formulations, and product R&amp;D.</p>
+            </article>
+            <article class="interest-item glass-card">
+              <span class="interest-num">03</span>
+              <h4>Bioinformatics</h4>
+              <p>Sequence analysis, BLAST, comparative genomics, Biopython, and annotation parsing.</p>
+            </article>
+            <article class="interest-item glass-card">
+              <span class="interest-num">04</span>
+              <h4>Computational Biology</h4>
+              <p>In-silico workflows, pairwise alignment, FASTA/GenBank processing, and visualization.</p>
+            </article>
+            <article class="interest-item glass-card">
+              <span class="interest-num">05</span>
+              <h4>Scientific Writing</h4>
+              <p>Academic research methodology, literature synthesis, poster presentations, and science communication.</p>
+            </article>
+            <article class="interest-item glass-card">
+              <span class="interest-num">06</span>
+              <h4>AI in Life Sciences</h4>
+              <p>Exploring AI-assisted molecular diagnostics, vaccine design, and precision medicine.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">02 / Technical Toolkit</span>
+          <h2>Capabilities across <em>wet lab</em><br>&amp; dry lab.</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card glass-card reveal">
+            <div class="skill-head">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 3h6M10 3v6.5L4.5 19a2 2 0 0 0 1.7 3h11.6a2 2 0 0 0 1.7-3L14 9.5V3"></path>
+                  <line x1="7.5" y1="14.5" x2="16.5" y2="14.5"></line>
+                </svg>
+              </div>
+              <div>
+                <span class="skill-cat">Wet Lab</span>
+                <h3>Laboratory &amp; Molecular Biology</h3>
+              </div>
+            </div>
+            <div class="tag-cloud">
+              <span>PCR Principles &amp; DNA Amplification</span>
+              <span>Aqueous &amp; Botanical Extraction</span>
+              <span>Fermentation Technology</span>
+              <span>Microbiology</span>
+              <span>CRISPR Fundamentals</span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal">
+            <div class="skill-head">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2 15c6.667-6 13.333 0 20-6"></path>
+                  <path d="M9 22c1.798-1.998 2.518-3.995 2.807-5.993"></path>
+                  <path d="M15 2c-1.798 1.998-2.518 3.995-2.807 5.993"></path>
+                  <path d="m17 6-2.5-2.5"></path>
+                  <path d="m14 8-1-1"></path>
+                  <path d="m7 18 2.5 2.5"></path>
+                  <path d="m3.5 14.5.5.5"></path>
+                  <path d="m20 9 .5.5"></path>
+                  <path d="m6.5 12.5 1 1"></path>
+                  <path d="m16.5 10.5 1 1"></path>
+                  <path d="m10 16 1.5 1.5"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="skill-cat">Dry Lab</span>
+                <h3>Bioinformatics &amp; Computational Biology</h3>
+              </div>
+            </div>
+            <div class="tag-cloud">
+              <span>Biopython</span>
+              <span>BLAST</span>
+              <span>Pairwise Sequence Alignment</span>
+              <span>Comparative Genomics</span>
+              <span>GenBank &amp; FASTA Handling</span>
+              <span>Restriction Enzyme Analysis</span>
+              <span>Virtual PCR Optimization</span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal">
+            <div class="skill-head">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <span class="skill-cat">Code &amp; Tools</span>
+                <h3>Programming &amp; Data</h3>
+              </div>
+            </div>
+            <div class="tag-cloud">
+              <span>Python</span>
+              <span>Streamlit</span>
+              <span>SQL (Basic)</span>
+              <span>SQLite</span>
+              <span>HTML5 &amp; CSS3</span>
+              <span>Data Structures</span>
+              <span>Biostatistics</span>
+              <span>ReportLab</span>
+              <span>Git &amp; GitHub</span>
+              <span>VS Code</span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal">
+            <div class="skill-head">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
+              </div>
+              <div>
+                <span class="skill-cat">Academia</span>
+                <h3>Research &amp; Communication</h3>
+              </div>
+            </div>
+            <div class="tag-cloud">
+              <span>Scientific Writing</span>
+              <span>Academic Writing</span>
+              <span>Research Methodology</span>
+              <span>Scientific Presentation</span>
+              <span>Event Coordination</span>
+              <span>MS Word &amp; PowerPoint</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header header-row reveal">
+          <div>
+            <span class="eyebrow">03 / Projects &amp; Work</span>
+            <h2>Turning scientific curiosity<br>into <em>usable systems.</em></h2>
+          </div>
+          <a href="https://github.com/singhparamdeep018-del" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+            <span>GitHub Profile</span>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Featured Project -->
+          <article class="project-card project-featured glass-card reveal">
+            <div class="project-meta">
+              <span class="project-index">01 · Featured Research</span>
+              <span class="mono-badge">2026</span>
+            </div>
+            <div class="project-content">
+              <span class="project-category">In-silico Computational Biology Project</span>
+              <h3>Comparative Genomics of Pathogenic <em>E. coli</em> Strains</h3>
+              <p>
+                Compared the complete genomes of <strong>E. coli O157:H7 Sakai</strong> and <strong>E. coli 55989</strong> to uncover genomic differences associated with pathogenicity. Performed whole-genome BLAST, genome-wide dot-plot analysis, circular genome comparison, and GenBank feature/annotation parsing using Biopython to map virulence-associated factors and Shiga-toxin-associated regions.
+              </p>
+              <div class="project-footer">
+                <div class="stack-tags">
+                  <span>Python</span>
+                  <span>Biopython</span>
+                  <span>BLAST</span>
+                  <span>GenBank</span>
+                  <span>Comparative Genomics</span>
+                </div>
+                <a href="https://github.com/singhparamdeep018-del" target="_blank" rel="noopener noreferrer" class="project-link">
+                  Explore on GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal">
+            <div class="project-meta">
+              <span class="project-index">02</span>
+              <span class="mono-badge">2026</span>
+            </div>
+            <div class="project-content">
+              <span class="project-category">Personal Bioinformatics Tool</span>
+              <h3>BioDNA-Inspector</h3>
+              <p>
+                Web-based DNA analysis application covering GC content, nucleotide composition, reverse complement, transcription, translation, and mutation generation. Integrates FASTA upload, pairwise alignment, restriction enzyme analysis, visualizations, and automated reporting.
+              </p>
+              <div class="project-footer">
+                <div class="stack-tags">
+                  <span>Python</span>
+                  <span>Biopython</span>
+                  <span>Streamlit</span>
+                  <span>FASTA</span>
+                </div>
+                <a href="https://github.com/singhparamdeep018-del" target="_blank" rel="noopener noreferrer" class="project-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal">
+            <div class="project-meta">
+              <span class="project-index">03</span>
+              <span class="mono-badge">2026</span>
+            </div>
+            <div class="project-content">
+              <span class="project-category">Team Project · Dept. of Biotechnology</span>
+              <h3>BioNeemix: Plant-Based Antifungal Spray</h3>
+              <p>
+                Formulated an eco-friendly antifungal spray combining neem (azadirachtin) and clove (eugenol) extracts—demonstrating stronger combined antifungal efficacy than either extract alone. Carried out aqueous extraction, clove-water preparation, and presented at Biotech Blooms Mini Project Day.
+              </p>
+              <div class="project-footer">
+                <div class="stack-tags">
+                  <span>Botanical Extraction</span>
+                  <span>Microbiology</span>
+                  <span>Product R&amp;D</span>
+                </div>
+                <a href="assets/event-certificates-bundle.pdf" target="_blank" rel="noopener noreferrer" class="project-link">View Display PDF ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal">
+            <div class="project-meta">
+              <span class="project-index">04</span>
+              <span class="mono-badge">2026</span>
+            </div>
+            <div class="project-content">
+              <span class="project-category">Team Project · VitaCore Challenge</span>
+              <h3>MicroMend: Microbial Product Concept</h3>
+              <p>
+                Developed and pitched MicroMend during the <em>Microbe-to-Market: Microbial Product Development Challenge</em> organized by VitaCore Club. Applied core biotechnology principles to design a practical microbial product solution in a competitive scientific setting.
+              </p>
+              <div class="project-footer">
+                <div class="stack-tags">
+                  <span>Microbial Biotechnology</span>
+                  <span>Innovation</span>
+                  <span>Scientific Pitching</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal">
+            <div class="project-meta">
+              <span class="project-index">05</span>
+              <span class="mono-badge">2026</span>
+            </div>
+            <div class="project-content">
+              <span class="project-category">Personal Software Project</span>
+              <h3>VITALOS: Hospital Management System</h3>
+              <p>
+                Multi-module hospital management application featuring secure Email OTP login, patient registration, doctor management, appointment scheduling, billing, and PDF invoice generation backed by SQLite and an interactive analytics dashboard.
+              </p>
+              <div class="project-footer">
+                <div class="stack-tags">
+                  <span>Python</span>
+                  <span>Streamlit</span>
+                  <span>SQLite</span>
+                  <span>ReportLab</span>
+                </div>
+                <a href="https://github.com/singhparamdeep018-del" target="_blank" rel="noopener noreferrer" class="project-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Internships & Training Section -->
+    <section id="internships" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">04 / Internships &amp; Training</span>
+          <h2>Hands-on training across<br><em>industry, academia &amp; global cohorts.</em></h2>
+          <p class="section-desc">Practical internships spanning industrial biotechnology, nanotechnology, bioinformatics, genomic data analysis, and molecular biology.</p>
+        </div>
+
+        <div class="internships-grid">
+          <!-- Panjab University Winter Training (upcoming) -->
+          <article class="internship-card internship-featured glass-card reveal">
+            <div class="internship-top">
+              <div class="internship-badges">
+                <span class="badge-soft gold">Winter Training · Upcoming</span>
+                <span class="mode-pill onsite">On-site</span>
+              </div>
+              <span class="mono-badge accent">29 Dec 2026 – 13 Jan 2027 · 120 hrs</span>
+            </div>
+            <h3>Winter Internship Trainee (NEP)</h3>
+            <p class="internship-org">Panjab University, Chandigarh</p>
+            <p class="internship-desc">
+              A 120-hour winter internship under the National Education Policy (NEP) framework at Panjab University, covering microbiology, genome data analysis, and fermentation, with hands-on laboratory and research exposure in a premier university environment.
+            </p>
+            <div class="stack-tags">
+              <span>Microbiology</span>
+              <span>Genome Data Analysis</span>
+              <span>Fermentation</span>
+              <span>NEP · 120 Hours</span>
+            </div>
+          </article>
+
+          <!-- Rapture Biotech -->
+          <article class="internship-card glass-card reveal">
+            <div class="internship-top">
+              <div class="internship-badges">
+                <span class="badge-soft">Industrial Training</span>
+                <span class="mode-pill onsite">On-site</span>
+              </div>
+              <span class="mono-badge accent">7 – 21 Dec 2026 · 2 wks</span>
+            </div>
+            <h3>Trainee – Advanced Technical Modules (Bioinformatics &amp; Nanotechnology)</h3>
+            <p class="internship-org">Rapture International Biotech Pvt Ltd · Mohali, India</p>
+            <p class="internship-desc">
+              Advanced industrial training with a dual specialization in Bioinformatics and Nanotechnology. Hands-on exposure to sequence similarity searching, phylogenetic analysis, protein–protein interaction networks, and molecular docking, alongside nanoparticle synthesis and nanobiotechnology applications in therapeutics and diagnostics.
+            </p>
+            <div class="stack-tags">
+              <span>Molecular Docking</span>
+              <span>Phylogenetic Analysis</span>
+              <span>Nanobiotechnology</span>
+              <span>Bioinformatics</span>
+            </div>
+          </article>
+
+          <!-- SWYNEX Technologies -->
+          <article class="internship-card glass-card reveal">
+            <div class="internship-top">
+              <div class="internship-badges">
+                <span class="badge-soft">Internship</span>
+                <span class="mode-pill remote">Remote</span>
+              </div>
+              <span class="mono-badge">Nov – Dec 2026 · 2 mos</span>
+            </div>
+            <h3>Bioinformatics Intern</h3>
+            <p class="internship-org">SWYNEX Technologies</p>
+            <p class="internship-desc">
+              Worked with biological datasets and computational biology tools, exploring genomic data analysis, processing, and data visualisation workflows.
+            </p>
+            <div class="stack-tags">
+              <span>Biological Datasets</span>
+              <span>Genomic Analysis</span>
+              <span>Data Visualisation</span>
+            </div>
+          </article>
+
+          <!-- GCI World U-Tokyo -->
+          <article class="internship-card glass-card reveal">
+            <div class="internship-top">
+              <div class="internship-badges">
+                <span class="badge-soft">International Cohort</span>
+                <span class="mode-pill remote">Remote</span>
+              </div>
+              <span class="mono-badge accent">Sep 2026 – Present</span>
+            </div>
+            <h3>Student Intern</h3>
+            <p class="internship-org">GCI World · Matsuo-Iwasawa Lab, University of Tokyo</p>
+            <p class="internship-desc">
+              Participating in the GCI World 2026 September Cohort, a three-month international online programme offered by the Matsuo-Iwasawa Laboratory at the University of Tokyo.
+            </p>
+            <div class="stack-tags">
+              <span>Global Programme</span>
+              <span>Matsuo-Iwasawa Lab</span>
+              <span>U-Tokyo</span>
+            </div>
+          </article>
+
+          <!-- Mathi LifeSciences -->
+          <article class="internship-card glass-card reveal">
+            <div class="internship-top">
+              <div class="internship-badges">
+                <span class="badge-soft">Internship</span>
+                <span class="mode-pill remote">Remote</span>
+              </div>
+              <span class="mono-badge">Jun – Jul 2026 · 2 mos</span>
+            </div>
+            <h3>Life Science Intern</h3>
+            <p class="internship-org">Mathi LifeSciences</p>
+            <p class="internship-desc">
+              Gained exposure to core biotechnology and life-science applications, building foundations in molecular biology, laboratory techniques (including certified PCR training), and biological research methodology.
+            </p>
+            <div class="stack-tags">
+              <span>Molecular Biology</span>
+              <span>PCR Training</span>
+              <span>Research Methods</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience, Scientific Contributions & Awards -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">05 / Leadership, Research &amp; Exposure</span>
+          <h2>Active in research spaces<br>&amp; <em>beyond the classroom.</em></h2>
+        </div>
+
+        <div class="exp-awards-grid">
+          <!-- Leadership Timeline -->
+          <div class="exp-column reveal">
+            <h3 class="sub-label">VitaCore Club Leadership · CGC University</h3>
+
+            <article class="timeline-card glass-card">
+              <div class="timeline-meta">
+                <span class="mono-badge accent">Sep 2026 – Present · 4 mos</span>
+                <span class="org-label">On-site · CGC University</span>
+              </div>
+              <h4>Joint Secretary</h4>
+              <ul>
+                <li>Contribute to event management, on-site coordination, and backend operations for departmental and university events.</li>
+                <li>Manage participant data, team coordination, and student outreach while liaising with faculty coordinators.</li>
+                <li>Awarded Certificate of Appreciation for coordinating <em>Microbe-to-Market</em> (24 Sept 2026).</li>
+              </ul>
+            </article>
+
+            <article class="timeline-card glass-card">
+              <div class="timeline-meta">
+                <span class="mono-badge">Jan 2026 – Sep 2026 · 9 mos</span>
+                <span class="org-label">On-site · CGC University</span>
+              </div>
+              <h4>Public Relations Officer</h4>
+              <ul>
+                <li>Represented VitaCore and maintained communication with students, faculty, and external participants.</li>
+                <li>Promoted club activities, events, workshops, and initiatives across relevant communication channels (Public Affairs &amp; Communication).</li>
+                <li>Awarded Certificate of Appreciation for coordinating <em>Campus Ferment Cafe</em> (11 Sept 2026).</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Contributions & Achievements -->
+          <div class="contrib-column reveal">
+            <h3 class="sub-label">Scientific Contributions &amp; Honors</h3>
+
+            <article class="highlight-card glass-card accent-border">
+              <div class="highlight-head">
+                <span class="badge-soft">Poster Presentation · ICPAH-2026</span>
+                <span class="mono-badge">Oct 2026</span>
+              </div>
+              <h4>Bioinformatics-Driven Molecular Diagnostics: Tools, Applications &amp; AI Integration</h4>
+              <p>Contributed and presented a scientific poster at the 1st International Conference on Pharmacy &amp; Allied Health (ICPAH-2026) and served on the organizing team.</p>
+            </article>
+
+            <article class="highlight-card glass-card">
+              <div class="highlight-head">
+                <span class="badge-soft gold">3rd Position · Winner</span>
+                <span class="mono-badge">11 Sept 2026</span>
+              </div>
+              <h4>Campus Ferment Cafe: Where Science Meets Taste</h4>
+              <p>Co-developed a fermented beetroot barfi via a three-day fermentation process, earning 3rd place at CGC University, Mohali.</p>
+            </article>
+
+            <article class="highlight-card glass-card">
+              <div class="highlight-head">
+                <span class="badge-soft gold">Statewide Merit</span>
+                <span class="mono-badge">May 2025</span>
+              </div>
+              <h4>PSEB Merit Certificate — Top 0.1%</h4>
+              <p>Ranked 157 in the Punjab School Education Board Class 12 Merit List (97.4%, Science PCB).</p>
+            </article>
+
+            <article class="highlight-card glass-card">
+              <div class="highlight-head">
+                <span class="badge-soft">Published Contributor</span>
+                <span class="mono-badge">Dec 2026</span>
+              </div>
+              <h4>RathBiotaClan Science Magazine</h4>
+              <p>Selected student contributor submitting a Life Science article promoting science communication and public research engagement.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Field Visit Photo Gallery -->
+        <div class="exposure-photos reveal">
+          <div class="exposure-head">
+            <h3 class="sub-label">Field Visits &amp; Scientific Exposure</h3>
+            <p class="exposure-note">Including CSIR-IMTECH (07 Apr 2026), INST Mohali visit, FSS-2026 National Conference, Biotech Blooms, Fermentation Technology Workshop, and Ideathon.</p>
+          </div>
+          <div class="photo-grid">
+            <figure class="photo-card glass-card" data-lightbox-src="assets/visit-inst-mohali-group.jpg" data-lightbox-title="Educational Visit — Institute of Nano Science and Technology (INST), Mohali" data-lightbox-issuer="Department of Biotechnology · CGC University" data-lightbox-date="2026" data-lightbox-category="Field Visit" tabindex="0" role="button" aria-label="View INST Mohali group visit photo full-screen">
+              <img src="assets/visit-inst-mohali-group.jpg" alt="Biotechnology students group photo at the Institute of Nano Science and Technology, Mohali" loading="lazy" decoding="async">
+              <figcaption>
+                <strong>Institute of Nano Science &amp; Technology (INST)</strong>
+                <span>Educational Visit · Mohali</span>
+              </figcaption>
+            </figure>
+            <figure class="photo-card glass-card" data-lightbox-src="assets/visit-inst-mohali-team.jpg" data-lightbox-title="INST Mohali Team Moment" data-lightbox-issuer="Department of Biotechnology · CGC University" data-lightbox-date="2026" data-lightbox-category="Field Visit" tabindex="0" role="button" aria-label="View INST Mohali team photo full-screen">
+              <img src="assets/visit-inst-mohali-team.jpg" alt="Paramdeep Singh with biotechnology classmates during an institutional visit" loading="lazy" decoding="async">
+              <figcaption>
+                <strong>Student Delegation · Peer Learning</strong>
+                <span>Science Outreach &amp; Visits</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates Gallery Section -->
+    <section id="certificates" class="section section-alt">
+      <div class="container">
+        <div class="section-header header-row reveal">
+          <div>
+            <span class="eyebrow">06 / Verified Credentials</span>
+            <h2>Certificates &amp; <em>continued learning.</em></h2>
+            <p class="section-desc">Click any certificate to inspect it in full-screen view with keyboard navigation. Filter by category below.</p>
+          </div>
+          <a href="assets/event-certificates-bundle.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+            <span>Event Archive PDF</span>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter certificates by category">
+          <button class="filter-btn active" type="button" role="tab" aria-selected="true" data-filter="all">All <span class="count" id="countAll">27</span></button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="courses">Specializations &amp; Courses</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="workshops">Workshops &amp; Internships</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="conferences">Conferences &amp; Events</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="awards">Leadership &amp; Awards</button>
+        </div>
+
+        <!-- Populated cleanly via script.js (keeps data structured & lightbox synced) -->
+        <div class="cert-grid" id="certGrid" aria-live="polite"></div>
+
+        <p class="bundle-note reveal">
+          Looking for the <strong>CSIR-IMTECH Visit</strong>, <strong>Fermentation Technology Workshop</strong>, <strong>Biotech Blooms (BioNeemix)</strong>, <strong>SciQuest 2025</strong>, or <strong>Ideathon</strong> certificates?
+          <a href="assets/event-certificates-bundle.pdf" target="_blank" rel="noopener noreferrer">Open the compiled Event Certificates PDF ↗</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact & Direct WhatsApp Query Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">07 / Contact &amp; Quick Query</span>
+          <h2>Let’s build something<br><em>biologically meaningful.</em></h2>
+          <p class="section-desc">Open to life-science internships, research collaborations, academic opportunities, and biotechnology R&amp;D discussions.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Details -->
+          <div class="contact-info glass-card reveal">
+            <h3>Contact Details</h3>
+            <p class="contact-intro">Reach out directly via WhatsApp, email, Instagram, LinkedIn, or GitHub.</p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-icon wa-tint">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                    <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.31-1.65a11.88 11.88 0 0 0 5.75 1.47h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.44zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.46-4.44 9.9-9.89 9.9zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"></path>
+                  </svg>
+                </div>
+                <div class="contact-copy">
+                  <small>Phone / WhatsApp</small>
+                  <a href="https://wa.me/919417428901" target="_blank" rel="noopener noreferrer">+91 94174 28901</a>
+                </div>
+                <button class="copy-btn" type="button" data-copy="+919417428901" aria-label="Copy phone number">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div class="contact-copy">
+                  <small>Email</small>
+                  <a href="mailto:singhparamdeep982@gmail.com">singhparamdeep982@gmail.com</a>
+                </div>
+                <button class="copy-btn" type="button" data-copy="singhparamdeep982@gmail.com" aria-label="Copy email address">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon li-tint">
+                  <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                  </svg>
+                </div>
+                <div class="contact-copy">
+                  <small>LinkedIn</small>
+                  <a href="https://www.linkedin.com/in/paramdeep-singh-rajput/" target="_blank" rel="noopener noreferrer">in/paramdeep-singh-rajput</a>
+                </div>
+                <a class="copy-btn" href="https://www.linkedin.com/in/paramdeep-singh-rajput/" target="_blank" rel="noopener noreferrer">Visit ↗</a>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon ig-tint">
+                  <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                </div>
+                <div class="contact-copy">
+                  <small>Instagram</small>
+                  <a href="https://www.instagram.com/i.x.param_/" target="_blank" rel="noopener noreferrer">@i.x.param_</a>
+                </div>
+                <a class="copy-btn" href="https://www.instagram.com/i.x.param_/" target="_blank" rel="noopener noreferrer">Follow ↗</a>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div class="contact-copy">
+                  <small>Location</small>
+                  <span>Mohali, Punjab, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-row">
+              <a href="https://www.linkedin.com/in/paramdeep-singh-rajput/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <span>LinkedIn</span>
+                <span>↗</span>
+              </a>
+              <a href="https://www.instagram.com/i.x.param_/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <span>Instagram</span>
+                <span>↗</span>
+              </a>
+              <a href="https://github.com/singhparamdeep018-del" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <span>GitHub</span>
+                <span>↗</span>
+              </a>
+              <a href="assets/paramdeep-singh-cv.pdf" download="Paramdeep-Singh-CV.pdf" class="social-pill">
+                <span>Download CV</span>
+                <span>↓</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive WhatsApp Query Form -->
+          <div class="query-card glass-card reveal">
+            <div class="query-head">
+              <h3>Send a Query</h3>
+              <span class="wa-pill">Direct to WhatsApp</span>
+            </div>
+            <p class="query-sub">Fill out the details below and submit to open WhatsApp with your message pre-filled for <strong>+91 94174 28901</strong>.</p>
+
+            <form id="whatsappForm" novalidate>
+              <div class="form-group">
+                <label for="visitorName">Your Name <span class="req">*</span></label>
+                <input type="text" id="visitorName" name="visitorName" placeholder="e.g., Dr. Ananya Sharma" required autocomplete="name">
+                <small class="field-error" id="nameError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="querySubject">Subject / Topic <span class="req">*</span></label>
+                <input type="text" id="querySubject" name="querySubject" placeholder="e.g., Bioinformatics Internship Opportunity" required>
+                <div class="topic-chips" aria-label="Quick topic suggestions">
+                  <button type="button" class="topic-chip" data-topic="Research Internship">Internship</button>
+                  <button type="button" class="topic-chip" data-topic="Scientific Collaboration">Collaboration</button>
+                  <button type="button" class="topic-chip" data-topic="Project Inquiry">Project</button>
+                  <button type="button" class="topic-chip" data-topic="General Query">General</button>
+                </div>
+                <small class="field-error" id="subjectError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="queryMessage">Message <span class="req">*</span></label>
+                <textarea id="queryMessage" name="queryMessage" rows="4" placeholder="Write your query, opportunity details, or message here..." required></textarea>
+                <small class="field-error" id="messageError"></small>
+              </div>
+
+              <button type="submit" class="btn btn-whatsapp">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.31-1.65a11.88 11.88 0 0 0 5.75 1.47h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.44zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.46-4.44 9.9-9.89 9.9zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"></path>
+                </svg>
+                <span>Send Query on WhatsApp</span>
+              </button>
+
+              <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>© <span id="year"></span> Paramdeep Singh</strong>
+        <span>Biotechnology · Bioinformatics · Research</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/paramdeep-singh-rajput/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.instagram.com/i.x.param_/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://github.com/singhparamdeep018-del" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick-Chat Button -->
+  <a
+    href="https://wa.me/919417428901?text=Hi%20Paramdeep%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-float"
+    aria-label="Chat with Paramdeep Singh on WhatsApp"
+  >
+    <span class="wa-float-tooltip">Chat on WhatsApp</span>
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.31-1.65a11.88 11.88 0 0 0 5.75 1.47h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.44zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.46-4.44 9.9-9.89 9.9zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"></path>
+    </svg>
+  </a>
+
+  <!-- Lightbox Modal for Certificates & Photos -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close preview">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="lightbox-stage">
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous image">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+
+        <img id="lightboxImg" src="" alt="">
+
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Next image">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox-caption">
+        <div class="lightbox-meta">
+          <span class="badge-soft" id="lightboxCategory">Certificate</span>
+          <span class="mono-badge" id="lightboxCounter">1 / 27</span>
+        </div>
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDetails"></p>
+        <div class="lightbox-actions">
+          <a id="lightboxDownload" href="" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Open Full Image ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
